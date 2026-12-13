@@ -2,6 +2,9 @@ id: 93
 externalId: 547295
 name: Czech Dark Lager
 style: Czech Dark Lager
-status: ferment
+status: ready
 brewed: '2026-10-25'
+bottled: '2026-12-04'
+abv: 5.6
+ibu: 21
 recipeId: 1519298
